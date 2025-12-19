@@ -1,1 +1,2 @@
 File 2 content
+New file 2 content
